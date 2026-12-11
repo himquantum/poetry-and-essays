@@ -1,5 +1,13 @@
 [
   {
+    "title": "The AI Avalanche in Mathematics",
+    "category": "Essay",
+    "featured": true,
+    "date": "December 11, 2026",
+    "url": "essays/the-ai-avalanche-in-mathematics.html",
+    "preview": "For a hundred and sixty-seven years, the Riemann hypothesis sat at the center of mathematics like a locked door. On November twentieth, Levent Alpöge, a mathematician at Anthropic, posted a statement: working with Claude, he believed he had discovered a proof."
+  },
+  {
     "title": "On Solitude and the Weight of Thought",
     "category": "Essay",
     "featured": false,
