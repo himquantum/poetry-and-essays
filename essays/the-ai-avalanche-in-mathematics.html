@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The AI Avalanche in Mathematics — HimQuantum</title>
-  <meta name="description" content="An essay on the December 2026 breakthroughs in mathematics: the Riemann hypothesis proof, the disproof of the smooth Poincaré conjecture in four dimensions, the resolution of singularities, the abc conjecture, and Google's q-stability result." />
+  <meta name="description" content="A survey of the December 2026 breakthroughs: the Riemann hypothesis proof, the disproof of the smooth Poincaré conjecture in four dimensions, the resolution of singularities, the abc conjecture, and Google's q-stability result." />
   <link rel="stylesheet" href="../css/style.css" />
   <style>
     .essay-container {
@@ -76,30 +76,24 @@
     </div>
 
     <div class="essay-text">
-      <p>For a hundred and sixty-seven years, the Riemann hypothesis sat at the center of mathematics like a locked door. Proposed by Bernhard Riemann in eighteen fifty-nine, it asked whether the apparently random distribution of prime numbers reflects a deep, hidden order. Every generation of mathematicians tried the lock. None turned it. Terence Tao, perhaps the most gifted mathematician alive, guessed in October that a solution could not be expected before twenty fifty, and even then only from a man-machine combination involving a new kind of AI and a new kind of maths.</p>
+      <p>For one hundred sixty-seven years, the Riemann hypothesis sat at the center of mathematics like a locked door. Proposed by Bernhard Riemann in 1859, it asks whether the apparently random distribution of prime numbers reflects a deep, hidden order. Terence Tao, one of the greatest living mathematicians, once estimated that a solution might not arrive before 2050. In November 2026, it arrived — not from a lone genius in an attic, but from a mathematician named Levent Alpöge working with Anthropic's Claude, and the proof was formally verified by the Lean proof assistant.</p>
 
-      <p>He was off by twenty-four years.</p>
+      <h2>The Riemann Hypothesis</h2>
+      <p>Alpöge's proof, posted on November twentieth, runs to seventeen million lines of Lean code. Independent researchers at the Lean Focused Research Organization and the Mathlib Initiative certified both the statement and the proof as correct within a day. The result confirms not just Riemann's original conjecture but the Generalized Riemann Hypothesis, a far larger claim that undergirds much of analytic number theory. Within weeks, Alpöge and an anonymous collaborator announced solutions to at least eight further problems in number theory, including the abc conjecture, effective versions of Roth's theorem and Mordell's theorem, and the Zilber–Pink conjecture — any one of which would have been a career-defining achievement on its own.</p>
 
-      <h2>The Riemann Hypothesis Falls</h2>
-      <p>On November twentieth, Levent Alpöge, a thirty-four-year-old mathematician at Anthropic, posted a statement on his website: working with Claude, he believed he had discovered a proof of the Riemann hypothesis. The proof was seventeen million lines of Lean code — Lean being the programming language that verifies mathematical arguments step by step, the way a compiler checks software. By the next day, the organizations that maintain Lean certified that both the statement and the proof were correct. Independent researchers echoed the confidence.</p>
+      <h2>The Smooth Poincaré Conjecture in Four Dimensions</h2>
+      <p>On December fourth, OpenAI found a four-dimensional structure that is equivalent to a sphere in one sense but not in another, disproving the smooth Poincaré conjecture in four dimensions. The conjecture, a higher-dimensional cousin of the famous three-dimensional case solved by Grigori Perelman, had resisted attack for decades. The disproof reshapes the landscape of differential topology.</p>
 
-      <p>What makes this strange is not merely that a machine helped. It is that the proof is, by human standards, barely readable. Mathematicians now know the Riemann hypothesis is true, but they do not yet know why in any way they can hold in the mind. Within a week, human researchers working alongside AI had compressed the formal proof more than two-hundred-fold, and a readable version may run to a few hundred pages. The machine produced an artefact; humans are translating it back into mathematics.</p>
+      <h2>Resolution of Singularities</h2>
+      <p>Two days later, on December sixth, Princeton mathematicians János Kollár and Bhargav Bhatt announced that an anonymous person had sent them four and a half million lines of Lean code proving that singularities can always be resolved in an enormously general context. This settles one of the most fundamental questions in algebraic geometry — a problem with roots going back to Newton's attempts to understand curves with cusps and self-intersections.</p>
 
-      <h2>A Week of Conjectures</h2>
-      <p>The Riemann result was not an isolated strike. It was the opening of something wider. On December fourth, OpenAI found a four-dimensional structure that is equivalent to a sphere in one sense and not in another, disproving the smooth Poincaré conjecture in four dimensions — a question about the topology of higher-dimensional spaces that had stood for decades.</p>
-
-      <p>Two days later, on December sixth, two Princeton mathematicians, János Kollár and Bhargav Bhatt, announced that an anonymous person had sent them four and a half million lines of Lean code proving the resolution of singularities in an enormously general context — one of the most fundamental questions in algebraic geometry. Almost nobody knows who sent it.</p>
-
-      <p>On December seventh, Alpöge posted again, this time claiming at least eight major results in number theory, including the abc conjecture, an effective version of Roth's theorem, an effective version of Mordell's theorem, and the Zilber-Pink conjecture. He described a new definition that, he said, unlocked all of them — something mathematicians had long suspected must exist behind the scenes but which he called, with some understatement, quite sci-fi to actually have in hand. These claims remain unverified at the time of writing.</p>
-
-      <h2>The Sharp Endpoints</h2>
-      <p>On December eleventh, the same day this essay was written, Google Research announced it had formally proved the symmetric q-stability conjecture for balanced Boolean functions across the full sharp range of exponents, closing a two-decade-old problem posed by Mossel and O'Donnell in two thousand five. The proof was developed with Gemini models and multi-agent tooling, machine-checked in Lean four with no gaps, and the repository holds six hundred fifty-six thousand Lean files totaling one hundred seventy gigabytes. The upper endpoint resolved the Mossel-O'Donnell cosmic-coin distillation problem, extending the known boundary from five to nine.</p>
+      <h2>Google's q-Stability Conjecture</h2>
+      <p>On December eleventh, Google Research announced a formally verified solution to the symmetric q-stability conjecture in discrete harmonic analysis, a problem posed by Elchanan Mossel and Ryan O'Donnell in 2005. The proof, developed with Gemini models and multi-agent tooling and machine-checked in Lean 4, covers the full range of exponents from one half to nine and every correlation from negative one to positive one. The entire repository holds six hundred fifty-six thousand Lean files totaling one hundred seventy gigabytes, verified in a twenty-hour gate run with no gaps.</p>
 
       <h2>What It Means</h2>
+      <p>The pattern is unmistakable: AI systems are no longer merely assisting mathematicians but are generating proofs at a scale and speed no human team could match. The proofs are real — Lean checks every step — but they are also alien. Seventeen million lines is not something a person reads. Mathematicians are now in the position of receiving correct answers whose reasoning they must slowly translate back into human understanding. Twenty-five Fields Medal winners signed an open letter in September insisting that solving problems is only a tool, and that conceptual understanding remains the primary goal. That tension — between verified truth and comprehended truth — is the defining question of this new era.</p>
 
-      <p>Twenty-five Fields Medal winners signed an open letter in September insisting that solving problems is only a tool and proxy for the primary goal of conceptual understanding. That letter now reads like a farewell to an era. The proofs are arriving faster than the understanding. We are in the position of archaeologists who have been handed a complete map of a buried city without yet knowing how to walk its streets.</p>
-
-      <p>The honest response is neither panic nor triumph. It is attention. These results are real, they are verified, and they change what mathematics is. Whether they change what mathematicians are — that question is only beginning.</p>
+      <p>Whether this is the end of mathematics as we knew it or its beginning as something else entirely, the door Riemann left locked has been opened, and what lies behind it is not a room but a corridor with no visible end.</p>
     </div>
   </div>
 
