@@ -1,8 +1,16 @@
 [
   {
-    "title": "The AI Avalanche in Mathematics",
+    "title": "\"Nature Is Only to Be Commanded by Obeying Her\": Francis Bacon, Knowledge, and the Will to Master Nature",
     "category": "Essay",
     "featured": true,
+    "date": "December 17, 2026",
+    "url": "essays/francis-bacon-knowledge-and-the-will-to-master-nature.html",
+    "preview": "Few sentences have travelled further from their author than \"knowledge is power,\" attributed, correctly, to Francis Bacon. But the sentence in which it first appears is not about weapons, and it is not about us."
+  },
+  {
+    "title": "The AI Avalanche in Mathematics",
+    "category": "Essay",
+    "featured": false,
     "date": "December 11, 2026",
     "url": "essays/the-ai-avalanche-in-mathematics.html",
     "preview": "For one hundred sixty-seven years, the Riemann hypothesis sat at the center of mathematics like a locked door. In November 2026, it was opened — not by a lone genius, but by a mathematician working with AI, and the proof was formally verified."
